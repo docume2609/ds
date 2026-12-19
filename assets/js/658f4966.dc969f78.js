@@ -1,1 +1,0 @@
-"use strict";(globalThis.webpackChunktest_website||=[]).push([[12079],{23595(e){e.exports=JSON.parse('{"metadata":{"permalink":"/ds/blog/page/388","page":388,"postsPerPage":1,"totalPages":388,"totalCount":388,"previousPage":"/ds/blog/page/387","blogDescription":"Blog","blogTitle":"Blog"}}')}}]);
